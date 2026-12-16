@@ -19,7 +19,10 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "name", "keyPath": "name" }
+            {
+              "name": "name",
+              "keyPath": "name"
+            }
           ]
         },
         {
@@ -27,8 +30,14 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "tripId", "keyPath": "tripId" },
-            { "name": "day", "keyPath": "day" }
+            {
+              "name": "tripId",
+              "keyPath": "tripId"
+            },
+            {
+              "name": "day",
+              "keyPath": "day"
+            }
           ]
         },
         {
@@ -36,7 +45,10 @@
           "keyPath": "id",
           "autoIncrement": true,
           "indexes": [
-            { "name": "tripId", "keyPath": "tripId" }
+            {
+              "name": "tripId",
+              "keyPath": "tripId"
+            }
           ]
         }
       ]
@@ -44,9 +56,21 @@
     "settings": {
       "storageKey": "tripmind_ai_key",
       "providers": [
-        { "id": "gemini", "label": "Gemini", "supported": true },
-        { "id": "openai", "label": "OpenAI", "supported": false },
-        { "id": "anthropic", "label": "Anthropic", "supported": false }
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
       ]
     },
     "limit": {
@@ -58,20 +82,60 @@
     }
   },
   "ai": {
-    "required": ["days", "checklist", "budget"],
+    "required": [
+      "days",
+      "checklist",
+      "budget"
+    ],
     "prompt": "You are a trip planning assistant. Based on the trip details below, draft a day-by-day itinerary, a packing and to-do checklist, and a budget split. Use only the details provided; do not invent prices, do not book anything, and do not give financial or travel booking advice. Respond with JSON only: {\"days\":[{\"day\":1,\"items\":[{\"place\":\"name\",\"time\":\"09:00\",\"cost\":25}]}],\"checklist\":[\"item 1\"],\"budget\":[{\"label\":\"Food\",\"amount\":200}]}. Return JSON only.",
     "mock": {
       "days": [
-        { "day": 1, "items": [ { "place": "Old Town walk", "time": "09:00", "cost": 0 }, { "place": "Museum", "time": "14:00", "cost": 18 } ] },
-        { "day": 2, "items": [ { "place": "Day trip", "time": "08:30", "cost": 45 } ] }
+        {
+          "day": 1,
+          "items": [
+            {
+              "place": "Old Town walk",
+              "time": "09:00",
+              "cost": 0
+            },
+            {
+              "place": "Museum",
+              "time": "14:00",
+              "cost": 18
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "items": [
+            {
+              "place": "Day trip",
+              "time": "08:30",
+              "cost": 45
+            }
+          ]
+        }
       ],
-      "checklist": ["passport", "adaptor", "comfortable shoes"],
-      "budget": [ { "label": "Food", "amount": 120 }, { "label": "Tickets", "amount": 80 } ]
+      "checklist": [
+        "passport",
+        "adaptor",
+        "comfortable shoes"
+      ],
+      "budget": [
+        {
+          "label": "Food",
+          "amount": 120
+        },
+        {
+          "label": "Tickets",
+          "amount": 80
+        }
+      ]
     }
   },
   "vendorFsrs": false,
   "vendorPdfjs": false,
-  "buyoutLink": "",
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01m9yqfc9mppeyzeqhqqkc3p80",
   "proKey": "tripmind",
   "proPrice": "19.99",
   "about": {
