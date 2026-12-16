@@ -1,0 +1,53 @@
+{
+  "name": "TripMind",
+  "shortName": "TripMind",
+  "tagline": "Local-first single-trip planning with AI itineraries",
+  "description": "Plan one trip from start to finish, in one local place: set the dates, destination and budget, add each day's places with addresses, times and costs, tick off a packing and to-do checklist, and keep the budget total and what is left in view. Bring your own Gemini key: AI builds a draft daily plan, route, budget split and checklist from your trip details. All data stays on your device and works offline. No servers, no accounts, no telemetry.",
+  "theme": "#2563eb",
+  "category": "Travel",
+  "price": 19.99,
+  "currency": "USD",
+  "platforms": ["PWA", "Microsoft Store"],
+  "iconShape": "card",
+  "free": { "text": "Plan one trip by hand, add places and a checklist, see budget totals, plus up to ~20 AI generations per month", "aiLimit": "up to ~20 AI generations per month" },
+  "pro": { "text": "Everything in Free, unlimited AI itinerary, route, budget and checklist generation, plus export", "price": "$19.99 once" },
+  "features": [
+    "One trip at a time: name, destination, date range and total budget",
+    "Daily sections with places, addresses, times, costs and notes",
+    "Static address cards with an open-in-maps link (no third-party map script)",
+    "Budget: per-day totals and what is left against the total budget",
+    "Packing and to-do checklist",
+    "AI draft daily plan, route, budget split and checklist (bring your own Gemini key)",
+    "All data stays on your device and the app works offline (IndexedDB + service worker)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    { "label": "Storage", "value": "100% on-device (IndexedDB); nothing is uploaded" },
+    { "label": "AI", "value": "Bring-your-own-key Gemini - we are not in the middle" },
+    { "label": "Offline", "value": "Works offline via the service worker" },
+    { "label": "Price", "value": "$19.99 one-time (Pro); Free tier with soft limits" },
+    { "label": "Privacy", "value": "No servers, no accounts, no telemetry" }
+  ],
+  "comparison": {
+    "title": "TripMind vs subscription trip planners",
+    "headers": ["TripMind", "Subscription trip planners"],
+    "rows": [
+      ["$19.99 once", "Subscription"],
+      ["100% on-device, offline-first", "Cloud account required"],
+      ["AI itinerary with your own key", "AI bundled in the subscription"]
+    ]
+  },
+  "faq": [
+    { "q": "Where is my trip data stored?", "a": "On your device in IndexedDB. Nothing is uploaded, and the app works offline." },
+    { "q": "How does the AI itinerary work?", "a": "It uses a bring-your-own-key model. Your trip details are sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request." },
+    { "q": "Does TripMind book flights or hotels?", "a": "No. TripMind is a trip planning tool. It does not book travel, sell tickets, or provide financial advice. The open-in-maps link just opens your own maps app to the address." },
+    { "q": "Is there a free version?", "a": "Yes - plan one trip by hand with places, checklist and budget totals, plus up to ~20 AI generations per month. Pro removes the AI limit." },
+    { "q": "How much is Pro?", "a": "$19.99 one-time, no subscription." }
+  ],
+  "differentiator": "One-time price + a fully on-device, offline single-trip planner + an AI itinerary from your own details.",
+  "keywords": ["trip planner", "itinerary", "travel plan", "vacation", "packing list", "travel budget", "single trip", "local", "offline", "privacy", "ai itinerary"],
+  "jsonldType": "SoftwareApplication",
+  "social": "TripMind: plan a trip locally - itinerary, budget and checklist in one offline place, $19.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
