@@ -1,6 +1,6 @@
 /* Factory skeleton service worker: offline-first shell caching.
    Caches the shell on install; every same-origin GET is cached on first fetch (cache-first). */
-const CACHE = 'tripmind-v2';
+const CACHE = 'tripmind-v3';
 const ASSETS = [
   './',
   './index.html',
