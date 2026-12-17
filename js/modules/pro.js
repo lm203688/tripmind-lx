@@ -38,6 +38,7 @@ export const MODULE = {
     return api;
   },
   render(el) {
+    const app = el.__api;
     el.innerHTML =
       '<div class="panel narrow">' +
         '<h2>Pro</h2>' +
@@ -48,7 +49,6 @@ export const MODULE = {
         '<p class="muted small" data-x="status"></p>' +
       '</div>';
     const q = (x) => el.querySelector('[data-x="' + x + '"]');
-    const app = el.__api;
     const show = (t) => { q('status').textContent = t; };
     q('buy').addEventListener('click', () => app.openCheckout());
     q('verify').addEventListener('click', async () => {
