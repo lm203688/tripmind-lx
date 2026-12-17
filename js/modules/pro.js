@@ -12,6 +12,7 @@ export const MODULE = {
     const KEY = (c.proKey || 'tripmind') + '_pro_key';
     const api = {
       buyoutLink: c.buyoutLink || '',
+      price: c.proPrice || '',
       isPro: () => Boolean(localStorage.getItem(KEY)),
       setPro: (k) => localStorage.setItem(KEY, String(k).trim()),
       clearPro: () => localStorage.removeItem(KEY),
@@ -40,7 +41,7 @@ export const MODULE = {
     el.innerHTML =
       '<div class="panel narrow">' +
         '<h2>Pro</h2>' +
-        '<p class="muted small">Unlock Pro — remove the free-tier AI limit and use every feature. One-time payment, no subscription.</p>' +
+        '<p class="muted small">Unlock Pro — remove the free-tier AI limit and use every feature. One-time payment' + (app.price ? ' $' + app.price : '') + ', no subscription.</p>' +
         '<div class="row"><button class="primary" data-x="buy">Upgrade to Pro</button></div>' +
         '<p class="muted small">After checkout, paste your license key below and verify.</p>' +
         '<div class="row"><input data-x="key" placeholder="License key" /><button class="ghost" data-x="verify">Verify</button></div>' +
